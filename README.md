@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-People are shocked to discover I have a police record but I love their greatest hits!
+I heard there was a new store called Moderation. They have everything there
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
