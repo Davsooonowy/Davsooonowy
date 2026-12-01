@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-I heard there was a new store called Moderation. They have everything there
+Some people say that comedians who tell one too many light bulb jokes soon burn out, but they don't know watt they are talking about. They're not that bright.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
