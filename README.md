@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-You can't run through a camp site. You can only ran, because it's past tents.
+Did you hear about the guy who invented Lifesavers? They say he made a mint.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
