@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-Did you hear about the guy who invented Lifesavers? They say he made a mint.
+Toasters were the first form of pop-up notifications.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
