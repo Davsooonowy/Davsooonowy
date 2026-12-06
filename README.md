@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-Toasters were the first form of pop-up notifications.
+This furniture store keeps emailing me, all I wanted was one night stand!
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
