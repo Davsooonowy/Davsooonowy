@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-Writing with a broken pencil is pointless.
+If you want a job in the moisturizer industry, the best advice I can give is to apply daily.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
