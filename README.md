@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-If you want a job in the moisturizer industry, the best advice I can give is to apply daily.
+What kind of award did the dentist receive? A little plaque.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
