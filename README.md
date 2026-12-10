@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-What kind of award did the dentist receive? A little plaque.
+Have you ever heard of a music group called Cellophane? They mostly wrap.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
