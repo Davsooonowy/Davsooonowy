@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-In my career as a lumberjack I cut down exactly 52,487 trees. I know because I kept a log.
+How do you teach a kid to climb stairs? There is a step by step guide.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
