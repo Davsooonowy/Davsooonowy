@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-How do you teach a kid to climb stairs? There is a step by step guide.
+I wanted to be a tailor but I didn't suit the job
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
