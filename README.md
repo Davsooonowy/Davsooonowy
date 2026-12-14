@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-I wanted to be a tailor but I didn't suit the job
+What do you call a fake noodle? An impasta.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
