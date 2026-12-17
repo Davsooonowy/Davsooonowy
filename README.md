@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-What did the late tomato say to the early tomato? I’ll ketch up
+I ate a clock yesterday. It was so time consuming.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
