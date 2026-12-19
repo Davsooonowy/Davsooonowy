@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-I saw an ad in a shop window, "Television for sale, $1, volume stuck on full", I thought, "I can't turn that down".
+My sea sickness comes in waves.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
