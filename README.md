@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-Whenever the cashier at the grocery store asks my dad if he would like the milk in a bag he replies, ‘No, just leave it in the carton!’
+Frankenstein enters a bodybuilding competition and finds he has seriously misunderstood the objective.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
