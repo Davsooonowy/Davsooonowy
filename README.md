@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-What do you call a girl between two posts? Annette.
+Geology rocks, but Geography is where it's at!
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
