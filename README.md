@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-Geology rocks, but Geography is where it's at!
+"Why do seagulls fly over the ocean?" "Because if they flew over the bay, we'd call them bagels."
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
