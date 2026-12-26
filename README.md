@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-"Why do seagulls fly over the ocean?" "Because if they flew over the bay, we'd call them bagels."
+I had a pair of racing snails. I removed their shells to make them more aerodynamic, but they became sluggish.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
