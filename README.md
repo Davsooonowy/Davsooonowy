@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-Why don't sharks eat clowns?  Because they taste funny.
+I was in an 80's band called the prevention. We were better than the cure.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
