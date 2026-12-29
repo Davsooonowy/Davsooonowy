@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-I was in an 80's band called the prevention. We were better than the cure.
+My dentist is the best, he even has a little plaque!
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
