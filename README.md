@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-My dentist is the best, he even has a little plaque!
+Why are giraffes so slow to apologize? Because it takes them a long time to swallow their pride.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
