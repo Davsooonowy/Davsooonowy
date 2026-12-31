@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-Why are giraffes so slow to apologize? Because it takes them a long time to swallow their pride.
+Why did the cookie cry? It was feeling crumby.
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
