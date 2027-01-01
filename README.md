@@ -25,7 +25,7 @@ I'm currently deep in **Software Engineering** and **Agentic AI** — building t
 
 <!-- joke-placeholder -->
 <!-- joke-content -->
-Why did the cookie cry? It was feeling crumby.
+Why do cows not have toes? They lactose!
 <!-- end-joke-content -->
 
 *Updates daily — come back tomorrow for a fresh one.*
